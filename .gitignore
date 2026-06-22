@@ -1,0 +1,28 @@
+# Dependencies
+**/node_modules/
+
+# Environment and local secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build outputs and generated artifacts
+**/build/
+**/dist/
+**/coverage/
+kickstart-full/.next/
+kickstart-full/ethereum/build/
+inbox/compile.output
+
+# Local deployment notes and generated addresses
+inbox/sepolia_contract_addr
+kickstart-full/ADDRESS
+metamask_test_acc.txt
+
+# Logs and OS/editor files
+**/*.log
+**/.DS_Store
+.DS_Store
+*.bundle
+.idea/
+.vscode/
